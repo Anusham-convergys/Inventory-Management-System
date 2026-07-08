@@ -1,0 +1,5 @@
+Laptop - 15 - 55000
+Mouse - 120 - 500
+Keyboard - 60 - 1200
+Monitor - 25 - 9000
+Printer - 10 - 15000
